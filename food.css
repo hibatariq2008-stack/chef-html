@@ -1,0 +1,215 @@
+/* for whole */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    /* outline: 1px solid red !important; */
+}
+body{
+    font-size: 16px;
+    margin: 0px;
+}
+
+ /* header text and button */
+.text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+ color: white;
+ position: relative;
+ top: 240px;
+}
+.h1{
+    font-size: 4rem;
+}
+.img1{
+height: auto;
+width: 100%;
+z-index: -1;
+opacity: 0.89;
+position: relative;
+top: -200px;
+} 
+
+/* for navbar */
+.ul{
+display: flex;
+justify-content: center;
+position: relative;
+top: -127px;
+list-style-type: none;
+gap: 160px;
+font-size: 2rem;
+color: #272829;
+}
+.ul li:hover{
+color: #E9E3DF;
+cursor: pointer;
+transition: all 1s ease;
+}
+
+/* for div container and button */
+.container{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+    background-color: #EAEFEF;
+    height: 70vh;
+    width: 100%;
+    position: relative;
+top: -10px;
+}
+.img2{
+    position: relative;
+    top: -24px;
+    left: 30px;
+    border-radius: 4px;
+}
+.con-box{
+    background-color: #EAEFEF;
+    height: 53vh;
+    width: 67%;
+    position: relative;
+    top: 0px;
+    z-index: 2;
+    left: 2%;
+}
+.con-text{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  text-align: justify;
+  justify-content: center;
+  padding-left: 5px;
+}
+.btn1{
+    background-color: #272829;
+    color: white;
+    height: 5vh;
+    width: 5vw;
+    margin-top: 10px;
+    border-radius: 2px;
+    outline: none;
+      border: none;
+    transition: all 1s ease;
+}
+.btn1:hover{
+    background-color: #706C61;
+    cursor: pointer;
+      outline: none;
+      border: none;
+}
+/* now its time for sections */
+.sections{
+    display: flex;
+    justify-content: space-evenly;
+}
+.section1{
+    border-top:3px solid red ;
+    height: 50vh;
+    width: 30vw;
+}
+.section2{
+        border-top:3px solid orange ;
+    height: 50vh;
+    width: 30vw;
+}
+.section3{
+        border-top:3px solid green ;
+    height: 50vh;
+    width: 30vw;
+}
+/* border text */
+.h12{
+    padding-top: 10px;
+    color: #272829;
+}
+.h31{
+    padding-top: 6px;
+    color: #272829;
+}
+.h32{
+    padding-top: 8px;
+    color: #272829;
+}
+.fa-check{
+    color: aqua;
+}
+ul {
+  list-style: none;   
+}
+.ul1 li {
+  display: flex;
+  padding-top: 15px;
+  gap: 8px;   
+}.ul2 li {
+  display: flex;
+  padding-top: 15px;
+  gap: 8px;   
+}
+.ul3 li {
+  display: flex;
+  padding-top: 15px;
+  gap: 8px;   
+}
+.ul1 i {
+  color: red;  
+}
+.ul2 i {
+  color: orange;  
+}
+.ul3 i {
+  color: green;  
+}
+/* for teachers pic */
+.h13{
+  margin-top: 10px;
+  text-align: center;
+}
+.t-box{
+  background-color: #F7F7F7;
+  height: 70vh;
+  width: 100%;
+}
+.t-pic{
+position: relative;
+top: 70px;
+ display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 100px;
+}
+.t-text{
+  text-align: center;
+  color: #D8D2C2;
+  position: relative;
+  top: 281px;
+  flex-direction: row;
+  display: flex;
+}
+.img3{
+border-radius: 50%;
+}
+.img4{
+border-radius: 50%;
+}
+.img5{
+border-radius: 50%;
+}
+.img6{
+border-radius: 50%;
+}
+/* for footer */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #555;
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 0.9em;
+}
+
+
+
+
+

@@ -1,0 +1,108 @@
+/* Mobile ke liye */
+ /* con-box or text or image and button */
+.container {
+    flex-direction: column;
+  }
+
+  .container img {
+    width: 100%;
+  }
+
+  .container .con-text {
+    width: 80%;
+  }
+  .img2{
+    position: relative;
+    top: -24px;
+    left: 0px;
+    border-radius: 4px;
+    height: auto;
+    width: 100%;
+}
+.con-box{
+    background-color: #EAEFEF;
+    height: 78vh;
+    width: 100%;
+    position: relative;
+    top: -46px;
+    z-index: 2;
+    left: 1px;
+}
+.btn1{
+    background-color: #272829;
+    color: white;
+    height: 5vh;
+    width: 10vw;
+    margin-top: 10px;
+    border-radius: 2px;
+    outline: none;
+      border: none;
+}
+.btn1:hover{
+    background-color: #706C61;
+    cursor: pointer;
+      outline: none;
+      border: none;
+}
+
+  /* nabvar */
+ .ul{
+display: flex;
+justify-content: center;
+position: relative;
+top: -127px;
+list-style-type: none;
+gap: 20px;
+font-size: 2rem;
+color: #272829;
+} 
+
+/* for sections */
+.sections{
+     display: flex;
+    flex-direction: column;
+  align-items: center; 
+}
+.section1{
+    border-top:3px solid red ;
+    height: 106vh;
+    width: 70vw;
+    position: relative;
+    z-index: 5;
+top: 293px;
+}
+.section2{
+        border-top:3px solid orange ;
+    height: 58vh;
+    width: 70vw;
+}
+.section3{
+        border-top:3px solid green ;
+    height: 53vh;
+    width: 70vw;
+}
+/* for teacher picture */
+.t-pic{
+  flex-direction: row;
+  display: flex;
+  flex-wrap: wrap;
+}
+.t-box{
+  background-color: #F7F7F7;
+  height: 125vh;
+  width: 100%;
+}
+/* for footer */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #555;
+    margin-top: 60px;
+    padding-top: 10px;
+    font-size: 0.9em;
+}
+
+
+
+
+
+
